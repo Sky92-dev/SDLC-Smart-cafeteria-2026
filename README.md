@@ -17,8 +17,8 @@ The documentation includes:
 5. **UX/UI Design** – User interface and user experience designs.
 6. **Sequence Diagrams** – Interactions between system components over time.
 7. **ER Diagram** – Database structure using Chen notation.
-8. **Test Cases** – Test scenarios and expected results.
-9. **Requirement Traceability Matrix** – Mapping requirements to corresponding test cases.
+8-1. **Test Cases** – Test scenarios and expected results.
+8-2. **Requirement Traceability Matrix** – Mapping requirements to corresponding test cases.
 
 ## Project Type
 Software Development Life Cycle (SDLC) – Academic Project
